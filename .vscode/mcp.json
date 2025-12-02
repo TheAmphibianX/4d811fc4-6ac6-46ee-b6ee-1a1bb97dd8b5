@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"my-mcp-server-1b471386": {
+			"url": "https://mcp.expo.dev/mcp",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}
